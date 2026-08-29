@@ -1,0 +1,9 @@
+{
+  "name": "vertex-diecast",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Vertex Diecast - Precision Die Casting & Engineering (static website)",
+  "scripts": {
+    "build": "node build-check.js"
+  }
+}

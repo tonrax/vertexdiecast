@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vertex Diecast</title>
+  <link rel="icon" type="image/png" href="assets/images/white (2).png">
+  <meta name="description" content="Submit a Request for Quote to Vertex Diecast. Share your component details, material, quantity and process requirements for a timely engineering response." />
+  <meta name="theme-color" content="#14315c" />
+  <link rel="canonical" href="quote.html" />
+  <meta property="og:title" content="Request a Quote | Vertex Diecast" />
+  <meta property="og:description" content="Submit your component requirement for a die casting or machining quotation." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/engineers-planning.jpg" />
+  
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html" class="brand" aria-label="Vertex Diecast home"><img class="brand-logo" src="assets/images/blue_(2).png" alt="Vertex Diecast" /></a>
+      <ul class="nav-links">
+        <li><a href="index.html" data-nav>Home</a></li>
+        <li><a href="about.html" data-nav>About</a></li>
+        <li><a href="products.html" data-nav>Products</a></li>
+        <li><a href="capabilities.html" data-nav>Capabilities</a></li>
+        <li><a href="quality.html" data-nav>Quality</a></li>
+        <li><a href="contact.html" data-nav>Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav"><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="index.html" data-nav>Home</a></li>
+      <li><a href="about.html" data-nav>About</a></li>
+      <li><a href="products.html" data-nav>Products</a></li>
+      <li><a href="capabilities.html" data-nav>Capabilities</a></li>
+      <li><a href="quality.html" data-nav>Quality</a></li>
+      <li><a href="contact.html" data-nav>Contact</a></li>
+    </ul>
+   
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumbs"><a href="index.html">Home</a><span>/</span><span>Request a Quote</span></div>
+        <h1>Request a Quote</h1>
+        <p>Share your component details below and our engineering team will review and respond with a quotation. The more detail you provide, the faster and more accurate our response.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid" style="grid-template-columns:1fr 1.8fr;gap:var(--space-5);align-items:start;">
+
+          <!-- Sidebar guidance -->
+          <aside class="reveal">
+            <span class="eyebrow">How it works</span>
+            <h2>Your enquiry, step by step</h2>
+            <p class="muted">A clear RFQ helps us respond accurately and quickly.</p>
+
+            <div class="timeline" style="margin-top:var(--space-4);">
+              <div class="timeline-item"><h4>Submit RFQ</h4><p>Complete the form with your component and process details.</p></div>
+              <div class="timeline-item"><h4>Engineering Review</h4><p>Our team reviews for manufacturability and feasibility.</p></div>
+              <div class="timeline-item"><h4>Quotation</h4><p>We respond with a clear quotation and lead time estimate.</p></div>
+              <div class="timeline-item"><h4>Tooling &amp; Sampling</h4><p>On approval, tooling is built and samples produced for approval.</p></div>
+            </div>
+
+            <div class="form-note" style="margin-top:var(--space-4);">
+              <strong>Note:</strong> This is a static website with no backend database. Submitting this form validates your input and opens your email client with the details pre-filled. To connect it to a live server, point the form action to your API endpoint.
+            </div>
+          </aside>
+
+          <!-- RFQ form -->
+          <div class="form-card reveal delay-2">
+            <h2 style="margin-bottom:var(--space-1);">Component &amp; Process Details</h2>
+            <p class="muted" style="margin-bottom:var(--space-4);">Fields marked with <span class="req">*</span> are required.</p>
+
+            <div class="form-success" id="quoteSuccess">
+              <strong>Thank you for your enquiry.</strong> Your email client should now be open with your RFQ details pre-filled. If it did not open, please email your details to sales@vertexdiecast.com.
+            </div>
+
+            <form id="quoteForm" novalidate>
+              <h4 style="margin-bottom:var(--space-2);color:var(--color-navy);">Contact Information</h4>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="qName">Name <span class="req">*</span></label>
+                  <input type="text" id="qName" name="name" required autocomplete="name" />
+                  <span class="err-msg">Please enter your name.</span>
+                </div>
+                <div class="field">
+                  <label for="qCompany">Company <span class="req">*</span></label>
+                  <input type="text" id="qCompany" name="company" required autocomplete="organization" />
+                  <span class="err-msg">Please enter your company name.</span>
+                </div>
+                <div class="field">
+                  <label for="qEmail">Email <span class="req">*</span></label>
+                  <input type="email" id="qEmail" name="email" required autocomplete="email" />
+                  <span class="err-msg">Please enter a valid email address.</span>
+                </div>
+                <div class="field">
+                  <label for="qPhone">Phone <span class="req">*</span></label>
+                  <input type="tel" id="qPhone" name="phone" required autocomplete="tel" />
+                  <span class="err-msg">Please enter a valid phone number.</span>
+                </div>
+                <div class="field full">
+                  <label for="qCountry">Country <span class="req">*</span></label>
+                  <input type="text" id="qCountry" name="country" required autocomplete="country-name" />
+                  <span class="err-msg">Please enter your country.</span>
+                </div>
+              </div>
+
+              <hr class="divider" />
+
+              <h4 style="margin-bottom:var(--space-2);color:var(--color-navy);">Component Details</h4>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="qPart">Part Name / Number <span class="req">*</span></label>
+                  <input type="text" id="qPart" name="partName" required />
+                  <span class="err-msg">Please enter a part name or number.</span>
+                </div>
+                <div class="field">
+                  <label for="qQty">Quantity <span class="req">*</span></label>
+                  <input type="number" id="qQty" name="quantity" required min="1" />
+                  <span class="err-msg">Please enter a valid quantity.</span>
+                </div>
+                <div class="field">
+                  <label for="qMaterial">Material / Alloy</label>
+                  <select id="qMaterial" name="material">
+                    <option value="">Select if known</option>
+                    <option>Aluminium &mdash; ADC12</option>
+                    <option>Aluminium &mdash; A383</option>
+                    <option>Aluminium &mdash; Other</option>
+                    <option>Zinc &mdash; Zamak 3</option>
+                    <option>Zinc &mdash; Zamak 5</option>
+                    <option>Zinc &mdash; Other</option>
+                    <option>Not sure / recommend</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="qProcess">Required Process <span class="req">*</span></label>
+                  <select id="qProcess" name="process" required>
+                    <option value="">Select a process</option>
+                    <option>High Pressure Die Casting</option>
+                    <option>CNC Machining</option>
+                    <option>Die Casting + Machining</option>
+                    <option>Tooling / Die Build</option>
+                    <option>Finishing / Surface Treatment</option>
+                    <option>Assembly</option>
+                    <option>Not sure / recommend</option>
+                  </select>
+                  <span class="err-msg">Please select a process.</span>
+                </div>
+                <div class="field full">
+                  <label for="qApplication">Target Application / Industry</label>
+                  <input type="text" id="qApplication" name="application" placeholder="e.g. automotive engine bracket, EV motor housing" />
+                </div>
+                <div class="field full">
+                  <label for="qMessage">Message / Additional Details</label>
+                  <textarea id="qMessage" name="message" rows="4" placeholder="Tolerances, surface finish, timeline, drawing references, etc."></textarea>
+                </div>
+                <div class="field full">
+                  <label for="qFile">Attach Drawing (optional)</label>
+                  <input type="file" id="qFile" name="drawing" accept=".pdf,.dwg,.dxf,.step,.stp,.jpg,.png" />
+                  <span class="hint">Accepted: PDF, DWG, DXF, STEP, JPG, PNG. File is not uploaded &mdash; attach it in your email client after submit.</span>
+                </div>
+              </div>
+
+              <div style="margin-top:var(--space-4);">
+                <button type="submit" class="btn btn-primary btn-lg btn-block">Submit RFQ</button>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand"><img class="brand-logo" src="assets/images/blue_(2).png" alt="Vertex Diecast" /></a>
+          <p>Precision die casting and engineering solutions for demanding industries &mdash; from tooling to finished, inspected component.</p>
+          <div class="social-row">
+            <a href="contact.html" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5.01A2.5 2.5 0 014.98 3.5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.4c0-1.29-.02-2.95-1.8-2.95-1.8 0-2.07 1.4-2.07 2.85V21H9z"/></svg></a>
+            <a href="contact.html" aria-label="X"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.5 8.6L23 22h-6.8l-5.3-7-6 7H1.8l8-9.2L1 2h7l4.8 6.4zM17.7 20h1.9L7.4 4H5.4z"/></svg></a>
+            <a href="contact.html" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.2-.4-4.7c-.2-.8-.9-1.5-1.7-1.7C19.4 5.2 12 5.2 12 5.2s-7.4 0-8.9.4c-.8.2-1.5.9-1.7 1.7C1 8.8 1 12 1 12s0 3.2.4 4.7c.2.8.9 1.5 1.7 1.7 1.5.4 8.9.4 8.9.4s7.4 0 8.9-.4c.8-.2 1.5-.9 1.7-1.7.4-1.5.4-4.7.4-4.7zM9.8 15.3V8.7l5.7 3.3z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="capabilities.html">Capabilities</a></li><li><a href="infrastructure.html">Infrastructure</a></li><li><a href="sustainability.html">Sustainability</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Solutions</h4><ul><li><a href="products.html">Products</a></li><li><a href="industries.html">Industries</a></li><li><a href="quality.html">Quality</a></li><li><a href="quote.html">Request a Quote</a></li></ul></div>
+        <div class="footer-col"><h4>Get in touch</h4><ul class="footer-contact">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Plot 14, MIDC Bhosari Industrial Estate, Pune, Maharashtra 417036, India</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3.1-8.6A2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg><span>+91 80882 97479</span></li>
+           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 5L2 7"/></svg><span>vishal@vertexdiecast.in</span></li>
+	    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 5L2 7"/></svg><span>support@vertexdiecast.in</span></li>
+          </ul></div>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2026 Vertex Diecast. All rights reserved.</span><span>Precision Die Casting &amp; Engineering Manufacturing</span></div>
+    </div>
+  </footer>
+
+  <button class="to-top" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+  <script src="js/script.js"></script>
+  <script>
+    // Wire RFQ form to open email client with pre-filled message
+    document.addEventListener('DOMContentLoaded', function () {
+      var form = document.getElementById('quoteForm');
+      if (!form) return;
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var lines = [];
+        lines.push('CONTACT INFORMATION');
+        lines.push('Name: ' + document.getElementById('qName').value.trim());
+        lines.push('Company: ' + document.getElementById('qCompany').value.trim());
+        lines.push('Email: ' + document.getElementById('qEmail').value.trim());
+        lines.push('Phone: ' + document.getElementById('qPhone').value.trim());
+        lines.push('Country: ' + document.getElementById('qCountry').value.trim());
+        lines.push('');
+        lines.push('COMPONENT DETAILS');
+        lines.push('Part Name/Number: ' + document.getElementById('qPart').value.trim());
+        lines.push('Quantity: ' + document.getElementById('qQty').value.trim());
+        lines.push('Material: ' + document.getElementById('qMaterial').value.trim());
+        lines.push('Process: ' + document.getElementById('qProcess').value.trim());
+        lines.push('Application: ' + document.getElementById('qApplication').value.trim());
+        lines.push('Drawing file: ' + (document.getElementById('qFile').files[0] ? document.getElementById('qFile').files[0].name : 'None attached'));
+        lines.push('');
+        lines.push('MESSAGE');
+        lines.push(document.getElementById('qMessage').value.trim());
+        var body = lines.join('\n');
+        var subject = 'RFQ: ' + document.getElementById('qPart').value.trim();
+        var mailto = 'mailto:sales@vertexdiecast.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+        window.location.href = mailto;
+        var success = document.getElementById('quoteSuccess');
+        if (success) { success.classList.add('show'); success.scrollIntoView({behavior:'smooth',block:'center'}); }
+        form.reset();
+        setTimeout(function(){ if(success) success.classList.remove('show'); }, 8000);
+      });
+    });
+  </script>
+</body>
+</html>
